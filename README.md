@@ -1,6 +1,6 @@
 # Todosian website
 
-Marketing site for [Todosian](https://github.com/isotjs/todosian-app), an Android app that manages todo lists stored as Markdown files inside an Obsidian vault.
+Marketing site for [Todosian](https://github.com/todosian/todosian-app), an Android app that manages todo lists stored as Markdown files inside an Obsidian vault.
 
 The site is a single page built with React and Vite. It follows Material Design 3 Expressive: tonal surfaces, fully rounded corners, fluid type, and the M3 motion curves. Colors are generated from a single seed and exposed as CSS custom properties.
 
@@ -85,7 +85,7 @@ The full third-party notices and license texts ship with the site under `/licens
 
 - Google Sans Flex, by Google, under the SIL Open Font License 1.1. License text: `public/licenses/OFL.txt`.
 - Material Symbols Rounded, by Google, under the Apache License 2.0. The bundled file is a modified subset of the original font, reduced to the icons used on the site. License text: `public/licenses/APACHE-2.0.txt`.
-- The app icon and screenshots come from the [Todosian](https://github.com/isotjs/todosian-app) Android app, licensed under Apache License 2.0. License text: `public/licenses/APACHE-2.0.txt`.
+- The app icon and screenshots come from the [Todosian](https://github.com/todosian/todosian-app) Android app, licensed under Apache License 2.0. License text: `public/licenses/APACHE-2.0.txt`.
 - React and React DOM, under the MIT License. Notice in `public/licenses/NOTICES.txt`.
 - Design references: the [Metrolist site](https://github.com/MetrolistGroup/metrosite), licensed under GPL-3.0, for the Material 3 Expressive token and typography approach, and the [isotjs portfolio](https://ismailtiryaki.dev/) for the color-token generation script.
 

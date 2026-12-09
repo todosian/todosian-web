@@ -1,6 +1,6 @@
 import { readFileSync, writeFileSync } from "node:fs";
 
-const REPO = "isotjs/todosian-app";
+const REPO = "todosian/todosian-app";
 const OUTPUT = new URL("../src/content/stats.json", import.meta.url);
 
 if (!process.env.CI && !process.env.VERCEL) {

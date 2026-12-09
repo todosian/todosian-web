@@ -17,7 +17,7 @@ Material Symbols Rounded
 
 Todosian app icon and screenshots
   Copyright isotjs.
-  From https://github.com/isotjs/todosian-app, licensed under the Apache
+  From https://github.com/todosian/todosian-app, licensed under the Apache
   License, Version 2.0.
   Full text: APACHE-2.0.txt
 
